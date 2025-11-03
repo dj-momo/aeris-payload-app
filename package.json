@@ -22,6 +22,11 @@
     "test:int": "cross-env NODE_OPTIONS=--no-deprecation vitest run --config ./vitest.config.mts"
   },
   "dependencies": {
+    "@emotion/cache": "^11.14.0",
+    "@emotion/react": "^11.14.0",
+    "@emotion/styled": "^11.14.1",
+    "@mui/material": "^7.3.4",
+    "@mui/material-nextjs": "^7.3.3",
     "@payloadcms/admin-bar": "3.62.0",
     "@payloadcms/db-mongodb": "3.62.0",
     "@payloadcms/email-resend": "3.62.0",
